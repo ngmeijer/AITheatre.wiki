@@ -1,11 +1,11 @@
 Welcome to the AITheatre wiki!
 
 During this 5-month project, we worked with international clients. We even went to Oslo, Norway for 2 working days! This helped immensely with communicating to & with the clients what we and they envisioned for the product. Being on location enabled us to work with professional actors and technicians of the theatre.
-
-The [trailer](https://www.youtube.com/watch?v=ZMRtUn0NElI) of our product.
-A [demo](https://youtu.be/Dc_UWwD1uJs) from our trip to Oslo.
-Motion capture [demonstration](https://youtu.be/zohGLrnGx54) 
-The [ChatGPT Unreal Engine prototype](https://youtu.be/83qs4mnQNac) 
+<br>
+The [trailer](https://www.youtube.com/watch?v=ZMRtUn0NElI) of our product.<br>
+A [demo](https://youtu.be/Dc_UWwD1uJs) from our trip to Oslo.<br>
+Motion capture [demonstration](https://youtu.be/zohGLrnGx54) <br>
+The [ChatGPT Unreal Engine prototype](https://youtu.be/83qs4mnQNac) <br>
 
 We crafted several technical prototypes, which allowed the client to determine what was feasible for their end-product, which is expected to premiere around January/February 2025.
 
