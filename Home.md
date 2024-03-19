@@ -55,6 +55,7 @@ Features:
 
 I personally focused mostly on the ChatGPT Unreal Engine prototype. This taught me a lot about the Blueprint system, and how it's possible to extend on that with custom nodes written in C++. 
 
-<h2>Main blueprint</h2>
-<img src="https://github.com/ngmeijer/AITheatre/assets/58357808/35d148e3-b03c-43c5-b439-c996c0c4d6b9" alt="Product trailer" width="450">
-[To blueprint](https://blueprintue.com/blueprint/s0s7946i/)
+<h2>ChatGPT/DALLE blueprint</h2>
+Right-click > open in new tab to inspect closely
+<br>
+<img src="https://github.com/ngmeijer/AITheatre/assets/58357808/80550daf-f091-496c-89dc-a2013b78aff3" alt="Main blueprint" width="1000">
