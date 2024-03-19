@@ -2,15 +2,24 @@
 
 During this 5-month project, we worked with international clients. We even went to Oslo, Norway for 2 working days! This helped immensely with communicating to & with the clients what we and they envisioned for the product. Being on location enabled us to work with professional actors and technicians of the theatre.
 <br><br>
-The [trailer](https://www.youtube.com/watch?v=ZMRtUn0NElI) of our product.<br>
 <a href="https://www.youtube.com/watch?v=ZMRtUn0NElI">
-  <img src="http://img.youtube.com/vi/ZMRtUn0NElI/1.jpg" alt="Product trailer" width="500">
+  <h2>Our final product trailer</h2>
+  <img src="http://img.youtube.com/vi/ZMRtUn0NElI/1.jpg" alt="Product trailer" width="300">
 </a>
 
-[![The trailer of our product](http://img.youtube.com/vi/ZMRtUn0NElI/1.jpg)](https://www.youtube.com/watch?v=ZMRtUn0NElI "Product trailer")
-[![A demo of our trip to Oslo](http://img.youtube.com/vi/Dc_UWwD1uJs/0.jpg)](https://www.youtube.com/watch?v=Dc_UWwD1uJs "Oslo demo")
-[![Motion capture demonstration](http://img.youtube.com/vi/zohGLrnGx54/0.jpg)](https://www.youtube.com/watch?v=zohGLrnGx54 "Motion Capture demo")
-[![The ChatGPT Unreal Engine prototype](http://img.youtube.com/vi/83qs4mnQNac/0.jpg)](https://www.youtube.com/watch?v=83qs4mnQNac "ChatGPT Unreal Engine prototype")
+<a href="https://www.youtube.com/watch?v=Dc_UWwD1uJs">
+  <h2>A demo of our trip to Oslo</h2>
+  <img src="http://img.youtube.com/vi/Dc_UWwD1uJs/0.jpg" alt="Product trailer" width="300">
+</a>
+
+<a href="https://www.youtube.com/watch?v=zohGLrnGx54">
+  <h2>Motion capture demonstration</h2>
+  <img src="http://img.youtube.com/vi/zohGLrnGx54/0.jpg" alt="Product trailer" width="300">
+</a>
+<a href="https://www.youtube.com/watch?v=83qs4mnQNac">
+  <h2>The ChatGPT Unreal Engine prototype</h2>
+  <img src="http://img.youtube.com/vi/83qs4mnQNac/0.jpg" alt="Product trailer" width="300">
+</a>
 
 We crafted several technical prototypes, which allowed the client to determine what was feasible for their end-product, which is expected to premiere around January/February 2025.
 
