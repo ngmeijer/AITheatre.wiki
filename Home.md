@@ -3,6 +3,10 @@
 During this 5-month project, we worked with international clients. We even went to Oslo, Norway for 2 working days! This helped immensely with communicating to & with the clients what we and they envisioned for the product. Being on location enabled us to work with professional actors and technicians of the theatre.
 <br><br>
 The [trailer](https://www.youtube.com/watch?v=ZMRtUn0NElI) of our product.<br>
+<a href="https://www.youtube.com/watch?v=ZMRtUn0NElI">
+  <img src="http://img.youtube.com/vi/ZMRtUn0NElI/1.jpg" alt="Product trailer" width="500">
+</a>
+
 [![The trailer of our product](http://img.youtube.com/vi/ZMRtUn0NElI/1.jpg)](https://www.youtube.com/watch?v=ZMRtUn0NElI "Product trailer")
 [![A demo of our trip to Oslo](http://img.youtube.com/vi/Dc_UWwD1uJs/0.jpg)](https://www.youtube.com/watch?v=Dc_UWwD1uJs "Oslo demo")
 [![Motion capture demonstration](http://img.youtube.com/vi/zohGLrnGx54/0.jpg)](https://www.youtube.com/watch?v=zohGLrnGx54 "Motion Capture demo")
