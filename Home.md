@@ -9,7 +9,9 @@ The [ChatGPT Unreal Engine prototype](https://youtu.be/83qs4mnQNac) <br>
 
 We crafted several technical prototypes, which allowed the client to determine what was feasible for their end-product, which is expected to premiere around January/February 2025.
 
-Our idea was to create a active courtroom case, which would be shown as an interactive theatre play. The case focused on "the opinion of AI about humanity and whether or not they are allowed to survive". Our assignment was to base our concept on the play "R.U.R." by Karel Čapek. Eventually, the project evolved into several technical demos that allowed our clients to see what's possible in the interactive digital space. It enabled them to iterate based on our research and hopefully release a theatre show soon.
+Our idea was to create a active courtroom case, which would be shown as an interactive theatre play. The case focused on "the opinion of AI about humanity and whether or not they are allowed to survive". Our assignment was to base our concept on the play "R.U.R." by Karel Čapek. 
+
+Eventually, the project evolved into several technical demos that allowed our clients to see what's possible in the interactive digital space. It enabled them to iterate based on our research and hopefully release a theatre show soon.
 
 <pre>
 Timeframe: September 2023 / January 2024
