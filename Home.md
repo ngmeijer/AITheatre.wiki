@@ -1,4 +1,4 @@
-Welcome to the AITheatre wiki!
+<h1> Welcome to the AITheatre wiki! </h1>
 
 During this 5-month project, we worked with international clients. We even went to Oslo, Norway for 2 working days! This helped immensely with communicating to & with the clients what we and they envisioned for the product. Being on location enabled us to work with professional actors and technicians of the theatre.
 <br><br>
