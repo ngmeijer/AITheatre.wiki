@@ -61,6 +61,5 @@ Right-click > open in new tab to inspect closely
 <img src="https://github.com/ngmeijer/AITheatre/assets/58357808/80550daf-f091-496c-89dc-a2013b78aff3" alt="Main blueprint" width="1000">
 
 <h1>Python snippets</h1>
-![image](https://github.com/ngmeijer/AITheatre/assets/58357808/2a3d1ec8-8291-4817-9569-86d7939dbc81)
-![image](https://github.com/ngmeijer/AITheatre/assets/58357808/be7fae22-9fef-4f2f-b29e-78a7612a7658)
-
+<img src="https://github.com/ngmeijer/AITheatre/assets/58357808/2a3d1ec8-8291-4817-9569-86d7939dbc81" alt="Main blueprint" width="500">
+<img src="https://github.com/ngmeijer/AITheatre/assets/58357808/be7fae22-9fef-4f2f-b29e-78a7612a7658" alt="Main blueprint" width="500">
