@@ -54,3 +54,7 @@ Features:
 </pre>
 
 I personally focused mostly on the ChatGPT Unreal Engine prototype. This taught me a lot about the Blueprint system, and how it's possible to extend on that with custom nodes written in C++. 
+
+[![Main blueprint](https://blueprintue.com/blueprint/s0s7946i/](https://blueprintue.com/blueprint/s0s7946i/)
+
+<iframe src="https://blueprintue.com/render/s0s7946i/" scrolling="no" allowfullscreen></iframe>
