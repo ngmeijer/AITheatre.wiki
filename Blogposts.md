@@ -431,7 +431,7 @@ Below, you can see a demonstration of the word streaming, as well as Text-to-spe
 
 https://github.com/ngmeijer/AITheatre/assets/58357808/8860886d-0f4a-474d-91b3-3023953385bf
 
-<h2>>Custom Unreal Engine nodes</h2>
+<h2>Custom Unreal Engine nodes</h2>
 
 - Prototype
 
@@ -450,6 +450,267 @@ In the image above, you can see the data that is received by the TCP server. Eve
 
 In this image, a testing UI is visible with buttons for changing the hand state, input fields for the server IP address and port as well as a log text to check whether or not the device connected successfully to the server.
 
-
 Unfortunately, this concept never made it to actual development of the feature.
 
+<h2>ChatGPT "Star Wars" type ChatGPT output</h2>
+
+- Empathize, Prototype
+
+When we had a client meeting in week 13, the client asked us if it would be possible to display the ChatGPT output like the iconic Star Wars credits scene. What they meant with that was that the words/sentences should slowly disappear into the void while new sentences are added.
+
+The reason for this was that during our testing phase in Oslo, we noticed that the eyes of our MetaHuman would move from left to right and back when the actor that was being used for the facial animation capture was reading the output. It felt like this would break the immersion, and therefore a solution was necessary to minimize or even prevent this eye-movement. There are still some refinements to do.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/e35b1965-5900-4303-9dad-472ad9bd23cd)
+
+<h2>Adding a menu for custom instruction setting</h2>
+- Empathize, Prototype
+
+To allow more user-friendly customization of the ChatGPT personality and other settings, we wanted a menu in which it is possible to change the custom instructions that are fed to ChatGPT. 
+
+I divided this into 3 categories:
+
+* Personality
+* Technical Details
+*DALL-E
+
+On application startup, it checks if there is a save file with previous custom instructions. If so, it loads that file and reads the contents. For each category, it assigns the correct instructions found in the file. Otherwise if no file exists, a grey "hint-text" is shown, which acts as a placeholder. It tells the user what they should enter in the textbox.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/dd90d55a-8564-41c0-b178-d2b646ed742e)
+
+<h2>Changing UI into tabs for ChatGPT, DALL-E & Custom Instructions</h2>
+
+- Prototype
+
+While the ChatGPT prototype was still in early-mid stages of development, I put everything (at that moment ChatGPT and DALL-E) on 1 screen, as you can see in the image below.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/bba70395-3810-4005-9007-a1b376efe7b4)
+
+The left half would serve as UI for ChatGPT, and the right half would show the output of DALL-E. However, eventually this started to feel too cluttered, especially when the custom instructions menu would be added.
+
+Now, each component has its own window. The custom instructions window is already shown in the last paragraph, so I won't show that again here.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/4a660f51-2924-420f-8835-9f829eae4c96)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/b3ff8141-64fe-488b-97c1-ff32f3d8a2e9)
+
+<h2>Acting as a testing rabbit for Motion Capture</h2>
+
+- Prototype, Test
+
+While at the theatre in our time in Oslo, we played with the idea of using motion capture to be able to give even more life and personality to the AI by copying the movements of the actor. 
+
+Back at Saxion, we were eager to test this with the motion capture suit Saxion had available. I served as the main testing rabbit, and also combined it with facial motion capture with the iPhone. It was a good learning experience for my "hardware" learning goal. 
+
+Eventually, we tested 2 different motion capture suits. First, the most accurate suit with sensors that are all connected to a wearable mainframe which sends the motion data to the computer hosting the motion capture software. 
+
+Second, we used a less advanced but still good enough motion capture suit, which consisted of wireless sensors for each body part. A full suit for this was not needed, only a vest and a lot of velcro bands to which the sensors were attached to. 
+
+I also helped others putting on the motion capture suits, not just wearing them myself. For the wired suit, it consisted of correctly placing all the sensors on each body part, wiring them through the suit to the mainframe and making sure it connected properly to the computer. The other suit was less work, which only required attaching the velco straps to the person, placing the sensors and turning them on. 
+
+Both suits were rather finnicky at times, since the wired suit's mainframe would sometimes not connect to the host. In the end, this was because the person that used the suit before us somehow broke the wearable mainframe. This is when we switched to the wireless suit. On that suit, some sensors would also not connect to the computer but that was just a matter of turning sensors off and on.
+
+
+<h1>Final touches to prototype, documentation, portfolio website | Nils | Week 16/17/18</h1>
+
+During these last few weeks of IMT&S, it was mostly wrapping up the project, such as fixing bugs, implementing small features and documenting my work. Other than that, I mainly worked on my portfolio website. 
+
+<h2>Small features</h2>
+
+- Prototype
+
+To polish the prototype a bit more, I decided to add some small features. These features were the ability to change the speed at which the ChatGPT output was streamed to the screen word-for-word. 
+
+The other feature was the ability to enable/disable the AI voice. This allows the client to save money, since the text-to-speech API is one of the most expensive parts (but still very cheap) of the prototype.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/16dd200a-a0c9-41ca-b142-da3ffc5cd3bf)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/4d825238-374e-4b81-a9d1-42cbf7f493ad)
+
+<h2>Documentation</h2>
+
+Documentation is important, so that the tech department at the theatre they are planning to create, can understand my workflow and recreate and improve on it with their own product. At least, that's assuming they receive our work. Besides that, it's good practice for me to document projects for a proper portfolio piece. 
+
+That's why I have written a document (Documentation ChatGPT prototype.p[df/docx ](http://prototype.pin/)[in](http://prototype.pin/) the hand-ins) describing the overall setup of the project, grouped blueprint nodes by functionality and commented all functions in the python code. It explains all the python functions.
+
+[Documentation ChatGPT prototype.docx](https://github.com/ngmeijer/AITheatre/files/14719828/Documentation.ChatGPT.prototype.docx)
+
+<h1>Learning goals justification, personal reflection | Nils</h1>
+Since the project took quite a different direction compared to what I initially had in mind when writing down these learning goals, they don't quite align the tasks I worked on anymore. However, I would say I still learned a lot of useful skills and knowledge, which are still very much relevant to my role of programmer.
+
+At first, we were planning to work in Unity since that was an engine I was already highly familiar with. Making use of Unity is also what all my learning goals mention. However, since we decided the MetaHuman technology (only available in Unreal Engine) would be a core part of our project, we found that it would be a better idea to work fully in Unreal Engine. When we eventually wanted to connect several independent parts of our concept, it would be easier (or even make it possible in general) to do that since it was all in the same engine. 
+
+
+However, I would have preferred to work with Unity if that would have been possible. 
+
+I also did not mention learning Python in my initial learning goals, even though it's one of, if not the main language used in AI engineering. It now is a language I feel confident with and can add to my collection of languages I'm familiar with. 
+
+
+<h2>Learning goal 1:</h2>
+
+As a general engineer, I want to gain knowledge during IMT&S and create a intermediate understanding about how to work with input/output devices (motion capture suits, camera, microphone, lighting, other types of sensors) and implement their usage into Unity, so companies that develop interactive installations/applications can see I have the basic skills to set up a structured and scalable workflow with these types of hardware.
+
+
+<h3>What did I work on for this learning goal?</h3>
+
+[Blogpost](https://aitheatre.wixsite.com/aitheatre/post/our-own-chatgpt-implementation-nils-week-9-10-11-12)
+
+*  "Hand-raising" application (networking)
+
+As a first prototype to test our concept for audience interactivity with the play, I made an application in which the user would click a "raise hand" or a "lower hand" button, which would notify the state of the users' hand. Eventually, this was supposed to transform into a wearable device which would detect the motion of the device, but we never got to that stage because of shifting project priorities & directions. 
+
+
+I also worked with setting up a Raspberry PI which would function as a server and communication point to the Unreal Engine prototype. The wearables (and at first the testing application) would communicate with the Raspberry PI, which would forward that data to Unreal Engine.
+
+
+[Blogpost](https://aitheatre.wixsite.com/aitheatre/post/refining-the-chatgpt-prototype-motion-capture-week-13-14-15)
+
+*  Motion capture suit - setting others up + wearing it myself.
+
+Since MetaHuman is a core part of our product, we researched how we could combine MetaHuman with motion capture technology. This allowed us to create a much more immersive and convincing MetaHuman experience. I myself didn't end up connecting this technology to Unreal Engine. However, I still learned a lot from the process of helping someone else into the suit, properly and efficiently wiring the sensors through the suit and placing them in optimal positions. 
+
+
+There also have been several occasions I have worn the suit myself, which taught me the do's and dont's of wearing a motion capture suit and how to properly moving around after doing the calibration setup. That setup took some tries initially to get right.
+
+
+[Blogpost](https://aitheatre.wixsite.com/aitheatre/post/refining-the-chatgpt-prototype-motion-capture-week-13-14-15)
+
+*  LiveLink facial motion capture
+
+Related to the previous point (motion capture suit) but still different enough to mention seperately. I personally worked with this technology the most at the start of the project. The purpose of this was to explore the technology to see if it was worth diving into and to see how it worked exactly. We later pitched this to the client and they were very positive about it, encouraging us to continue with the technology. 
+
+
+<h3>Reflection:</h3>
+
+I would say I learned a lot about working with motion capture, both being in and out of the suit. Since I also worked with LiveLink/facial motion capture, it taught me how to set up that process in Unreal Engine and how to “render” animations, with data which comes from a recording made previously.
+
+
+I also worked with setting up a communication line between wearable devices (in this case it was a prototype app on my phone and my PC acting as server), which I placed under this learning goal since it does have some sort of input/output. This taught me about networking (haven’t passed the course yet) and a bit of Python programming. 
+
+
+So while the learning goal changed significantly over the course of 5 months, I still learned a lot of new skills that are applicable to my working field and relevant to future jobs.
+
+
+<h2>Learning goal 2:</h2>
+
+As an aspiring AI engineer, I want to gain knowledge during IMT&S and create an intermediate understanding of machine & deep learning (this includes deepfakes if our concept includes that topic), by doing research and implementing this knowledge into Unity. This should result in an AI model capable of performing certain tasks, such as (but not limited to) having conversations with the user. This way, I will be more employable for companies develop applications that involve ML/DL.
+
+
+<h3>What did I work on for this learning goal?</h3>
+
+[Blogpost 1](https://aitheatre.wixsite.com/aitheatre/post/refining-the-chatgpt-prototype-motion-capture-week-13-14-15)
+
+[Blogpost 2](https://aitheatre.wixsite.com/aitheatre/post/final-touches-to-prototype-documentation-portfolio-website-nils-week-16-17-18)
+
+[Blogpost 3](https://aitheatre.wixsite.com/aitheatre/post/our-own-chatgpt-implementation-nils-week-9-10-11-12)
+
+Fully custom Unreal Engine plugin for:
+
+* ChatGPT (including custom instructions setting)
+
+Utilizing the OpenAI API through Python and a 3rd party TCP server plugin, I was able to create our own custom implementation of the Large Language Model into Unreal Engine 5.3. It's very easy to switch between the less-advanced but cheaper LLM GPT-3.5-Turbo and the newer but more expensive model GPT-4.
+
+* Stable Diffusion
+
+Before DALL-E 3 came out, I looked into Stable Diffusion. It's a deep learning text-to-image AI model. However, there were several big caveats to it. First of all, it required a powerful PC to generate images at an acceptable speed. Having to wait multiple minutes before an output was generated was not acceptable. During some of the tests, it even took up to half an hour depending on the amount of detail in the image. And even then, we didn't really get the result we wanted from it. 
+
+* DALL-E 3 
+
+Since Stable Diffusion didn't yield the results we were expecting and hoping for, we decided to wait for the API release of DALL-E 3. According to leaks and expectations, the release was scheduled for OpenAI's DevDays, which ended up being the case. In the meantime, I used the older/current-gen DALL-E 2 model. Like I expected, I only needed to change the model target to make use of the newer image generation model.
+
+* Text-to-Speech 
+
+To increase accessibility and the capability of using audience voice input for ChatGPT, I implemented this functionality into the prototype. With this, we'd be able to use shotgun microphones which are specifically designed for our usecase and we would get clear input data for the API to transcribe. 
+
+* Speech-to-Text
+
+To increase immersiveness and give more of a personality to the AI, I also researched the Speech-to-Text API. This takes in a string (collection of words/characters), sends that to OpenAI and magically provides us with an MP3 file which can be played in Unreal Engine. It's possible to choose from a set of 6 voices, to allow for more customization of the character.
+
+Implementing all these APIs made me much more comfortable with Python, blueprints in Unreal Engine and C++. I used C++ because the functionality I needed to implement the APIs or fix bugs wasn't always provided by blueprint nodes. Therefore, it was necessary to write a custom implementation for that. 
+
+
+<h3>Reflection:</h3>
+
+In hindsight, it was way too ambitious to say I would develop my own AI language model, so instead I used the OpenAI API. This still taught me a lot of LLM, and I learned Python, Unreal Engine Blueprints and C++ in the process.
+
+
+It taught me custom node programming with C++ in Unreal Engine because many functionalities I needed were not available in Unreal Engine so that required me to build it myself. It took some time to figure out how to get it working smoothly, but now I have that knowledge and are able to apply that more quickly in future projects.
+
+
+<h2>Learning goal 3:</h2>
+
+As a gameplay/general engineer, I want to gain knowledge during IMT&S and create an intermediate understanding on how I can create a smooth sound experience for an interactive prototype (an audio manager, capability to change music/SFX/voice volume, etc). I will work together with the sound designer/artist to ensure we will develop a workflow that’s convenient for all users, and will result in a pleasant experience for the user. This way, I will be more employable for smaller/indie studios as I will have more general/broad skills
+
+
+<h3>What did I work on for this learning goal?</h3>
+
+[Blogpost](https://aitheatre.wixsite.com/aitheatre/post/our-own-chatgpt-implementation-nils-week-9-10-11-12)
+
+* Processing audio input for Speech-to-Text API output.
+
+For this functionality, I needed to be able to detect input from my microphone, save it to a file and let the API do the processing. To record the audio, I used the default Synth component in an AudioManager 
+
+* Processing and playing Text-to-Speech API output.
+
+To give our character more life and make the experience more immersive, I used the TTS API. To do this, I used an external plugin (Runtime Audio Importer) which helped me import the output from the API into Unreal Engine and play it as soon as it was done processing and generating the voice.
+
+
+<h3>Reflection:</h3>
+
+Both these tasks helped me a bit with becoming familiar with audio in Unreal Engine by utitilizing the sound system and other requirements, but I expected and would have like to have worked more on this learning goal.
+
+
+This learning goal faded out a bit, since we worked much less with audio than expected when composing the learning goals. I did work a bit with audio because of the text-to-speech and speech-to-text functionality in the ChatGPT prototype, but that’s about it. 
+
+
+Instead, I worked on my portfolio website which still taught me plenty of new things. For example, I am now more familiar with PHP server programming (to handle communication between client-server side data transferring). I also sharpened my Javascript & HTML/CSS skills. So I would say that still suffices for the amount of work a learning goal (in this case one that’s about web development, front- & back-end) should receive.
+
+
+__During the last few weeks, I spent most of my time working on my portfolio website. This was because most of my work was done and I would be more productive working on a functional portfolio website since I didn't really have one at the time.__
+
+[Blogpost](https://aitheatre.wixsite.com/aitheatre/post/final-touches-to-prototype-documentation-portfolio-website-nils-week-16-17-18)
+
+
+<h3>Describe your learning activities within the project.</h3>
+
+*          Describe the learning activities you carried out within the various steps of the design model the teams used to develop the results of the various projects.
+
+Design model: Design thinking
+
+The first few weeks of the project was mostly brainstorming ideas collectively with the team. Occasionally with the clients as well, when we had one of our weekly meetings. During those meetings, they would provide feedback and we’d iterate on that, after which we’d present our findings during the following meeting. That’s how we went through the initial design thinking phases such as empathize, define, ideate and sometimes prototype. Most of the time, we also cycled through the phases individually. Especially as engineer & developer of the ChatGPT prototype, I needed to get feedback regularly and implement those ideas when & if I could. This required me to work separately a bit from the rest of my team, since they were often working on other activities unrelated to the ChatGPT prototype.
+
+ 
+
+By the time we went on the Oslo trip, we also added the Test phase to this list. In Oslo, we were able to test physically and with multiple professionals from the theatre and AI development field.
+
+ 
+
+*          What knowledge in the field of immersive technologies and storytelling did you gather and how did you apply it?
+
+I learned how to work with technology such as motion capture (both body and face), several programming languages (PHP for my website, Python for ChatGPT, Unreal Engine Blueprints & C++ for the prototype)
+
+ 
+*          What research methods did you use to gather this knowledge?
+
+Desk research, field research/testing on-site & online with clients.
+
+ 
+*         How will your learning activities help you to find the graduation job you are looking for?
+
+Since I worked with Unreal Engine during this project, I am now much more comfortable with the engine. Previously, I had only worked 1 Personal Portfolio course with the engine. Now I can also include graduation internships that work with Unreal Engine in my search.
+
+ 
+*         To what extent did your learning activities contribute to your desired profile as a CMGT professional?
+
+Since I learnt about several new technologies (MetaHuman, motion capture (body & face)), this gave me a portfolio piece I am happy with and increases my portfolio diversity. This helps appeal to a wide set of employers and should make it easier to find a job that is tailored to my CMGT profile.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/5b6f6d65-a472-4d3c-80c3-b6a3637a07ec)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/ebe46b6d-5630-4ebd-a79c-8d76fdb7f016)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/b4131942-3af4-426f-8a61-e5846d74e03d)
+
+Reflecting on this data, I can confidently say I have been a valuable member of the team, and made a good contribution the our final product. Working in this team has helped me becoming more involved in discussions, for example during brainstorming the concepts & while iterating on features. As mentioned above in the learning goal justification, I have learned a lot of new skills (Unreal Engine, Python, MetaHuman) that will help me in the professional field. 
+
+Because of this new-found experience with Unreal Engine, I am now seriously considering applying for an Unreal Engine-specific internship, rather than limiting myself to just Unity. In the long term, this will help my career prospects significantly.
+
+Some things that went well: going from barely any experience in Unreal Engine & Python, to feeling comfortable with both. The result of this is a nice prototype I can be proud of to be put on my portfolio. I also learned to be more involved with discussions, rather than staying in my shell and only work on my direct tasks. This increased my overall team input and influence which was a point I could improve on during the midterm.
+
+Things that could have gone better: ask for help earlier on. I spent a bit too much time figuring out a certain problem, while I was looking in the wrong direction for solutions. If I had asked someone with a bit more experience in UE5, the solution might’ve been found earlier. 
+
+I would say it is very doable for our client to continue (or rather, start over since that is what they want) the project with our work in mind as an inspiration. Since I wrote a documentation as best I could and organized the blueprints into commented sections, it should be very possible for a new developer to create the play.
