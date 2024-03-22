@@ -1,4 +1,4 @@
-This wikipage is a very long one, please use the sidebar on the right to navigate through the content!
+__This wikipage is a very long one, please use the sidebar on the right to navigate through the content!__
 
 <h1>Brainstorming & technical research | Nils - week 1/4</h1>
 
@@ -328,8 +328,128 @@ As you can see, the images do not match the given prompt at all. Again, this is 
 
 If none of these plugins work properly, it could be worth considering making our own implemetation of the API in Unreal Engine. But also for that, there are dangers to consider. As I mentioned, I don't have a lot of experience in Unreal Engine, so developing a plugin might be too much for 1 developer, especially since I am also responsible for setting up the server and get it to communicate with at least the Unreal Engine side. A possible solution for this would be to try a course on how to create that specific plugin, using [this resource](https://www.udemy.com/course/unreal-engine-creating-a-chatgpt-dalle-plugin/#reviews).
 
-
 Secondly, all documentation provided by OpenAI is written in Python, or Node.js. I am not sure how the conversion from either of those languages to Unreal Engine C++ would work. 
 
-
 And finally, at the moment we are already in week 8. The deadline for the final prototype might be approaching too fast to develop our own plugin.
+
+<h1>Midterm reflection</h1>
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/7094bc45-86d7-46c5-9b97-6a235966b719)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/bfab18a0-fa3f-40ae-b784-986ff060f1a7)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/2f77cbd7-41cc-4995-9b51-6c770c52e752)
+
+Seeing these results formatted in graphs, I think overall I am a valuable team member and contribute actively to the project. Some of my lowest scores (76%, 80%, 84%) relate to proactively taking part in discussions, providing feedback etc. So that means I should be engaging a bit more with my team, rather than staying in my bubble and working on my tasks. So that's something I can improve on.
+
+On the other hand, my feedback for my work and work ethics is quite good. So that's one of my strong points.
+
+<h1>Oslo - trip reflection</h1>
+From November 22nd to the 25th (including travel days on the 22nd and 25th), we had the opportunity to visit the theatre that provided us with our assignment.  On the 23rd and 24th, we spent the day at the theatre, in one of their performance halls.  Both of our contact persons with whom we have been in regular contact with regarding our progress and the planning of the trip were present as well and spent the majority of both days iterating on our concept. I think we can say that the product wouldn't have turned out the same if we did not get the chance to visit Oslo. It felt much better to be able to work together physically, in the very theatre that would show the play.
+
+
+On the 2nd day, they invited a professional from the machine learning/AI development industry, to whom we showcased our current prototype. 
+
+
+Regarding specific tasks I personally worked on, that has already been written about in the blog post about week 11. To reflect on what went well and what could have gone better specifically during this trip, we decided to make individual blogposts about it.
+
+
+Since we only spent 2 working days there instead of the initially planned 5 working days (when we were still applying for the Erasmus grant), it was very important to make the most of the hours we had. 
+
+
+Something that could have gone better, is that we didn't really have a testing plan in mind. Then again, our concept wasn't set in stone yet so it was challenging to pinpoint exactly what we wanted to test. 
+
+
+We didn't really have a plan of approach (or not as much as we would have liked/should have) since the days/weeks before travelling to Oslo, we were busy with planning the trip &(me personally) fixing bugs that were essential to have removed before being on-site in Oslo. 
+
+
+For my tasks, we were able to properly test the custom instructions, ChatGPT itself, DALL-E and the Whisper (text-to-speech and speech-to-text) API. So in my eyes, the trip was succesfull and very useful for our end result. Being able to work together with the theatre employees really boosted our creative capacity and allowed us to really show what the technology we were working with was capable of doing.
+
+
+After listening to client feedback about the way the ChatGPT output appeared on screen, I worked on 3D text instead of a simple 2D text object on the screen. This made the sentences/words that were not relevant anymore slowly disappear off the screen. [Relevant blogpost here.](https://aitheatre.wixsite.com/aitheatre/post/refining-the-chatgpt-prototype-motion-capture-week-13-14-15)
+
+
+As you can see in the video below, it was very interesting to see how much difference it makes to have a professional actor/actress being the facial motion capture target vs someone who has no experience acting. The amount of facial expressions of the MetaHuman while the actress was performing was much larger than when our contact person (the man with the purple sweater) was acting. This shows the importance of exaggeration with articulation so that the facial motions properly transfer to the MetaHuman.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/bae23bfe-81db-430d-9e3d-c50399dc49cb)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/27d2172e-e0de-4840-8cb7-9421d7749317)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/4c827d0e-ae38-41c7-b65a-90b5fd49d269)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/c9bbe584-e70d-4a6d-905e-dd0bc206dd6e)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/1824c078-1a4e-48d7-8e70-8c3c7c9f3951)
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/17a2be85-8d0a-4afd-89fc-2a4e2298d450)
+
+<h1>Our own ChatGPT implementation, Audience app | Nils - Week 9/10/11/12</h1>
+During week 9, I started working on implementing our custom ChatGPT. This included communication with the GPT-4 Large Language Model, as well as the recently released DALL-E 3 image generation model. OpenAI also offers a Text-to-speech (TTS) and Speech-to-text (STT) API. For research purposes and to explore possible directions we can take with our concept, we decided to implement these functionalities as well. 
+
+
+<h2>hatGPT 3.5 Turbo / ChatGPT-4</h2>
+
+- Ideate, Prototype
+
+Initially, I used ChatGPT 3.5 Turbo, which is the most-used LLM (Large Language Model), but also more technologically outdated compared to ChatGPT-4. I decided to switch to GPT-. It is more capable of providing accurate and nuanced responses. This is important, since the play requires the AI to stay in its role and understanding a prompt and intelligently provide a fitting answer contributes to the immersiveness of the performance. However, for testing the functionality itself and not the quality of the output, I will use ChatGPT 3.5 Turbo since ChatGPT 4 is much more expensive. As you can see in the image below, I used $0.67 of funds in 2 days with ChatGPT 4, compared to only $0.10 in nearly a whole month of development. That's 7x the cost, not even taking into account the usage time of ChatGPT 4.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/d93e0d10-ae8b-434e-9f61-a5b48ef189d3)
+
+<h2>DALL-E 3</h2>
+
+- Ideate, Prototype
+
+On November 6th, the OpenAI DevDays took place. At this event, the newest image generation model DALL-E 3, which is the successor to DALL-E 2. The image quality of the new model is much, much better and offers more detailed and photo-realistic output. A downside is the cost per image generated, but for one night of theatre play, that cost is still only €1 at most, since image generation will only be done occasionally. The cost is also dependent on the resolution of the output image. 
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/70d0ecf9-08aa-456e-83f1-4555b671ba9c)
+
+<h2>Text-to-speech (TTS)</h2>
+
+- Define, Prototype, Testing
+
+The text-to-speech API allows us to give more personality to the AI. Rather than just seeing some text appear on the screen, the audience is able to hear "the voice of the AI". This feature is not something we definitively will use in the final prototype, but it is valuable to explore the technology, for the concept and for my own personal development. 
+
+During the testing phase, the clients asked if it was possible to train the model, by using data of their own voice recordings. However, OpenAI does not allow this functionality at the moment, regardless of if it is even possible to do this at a large scale. 
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/0f145961-761d-46f9-bf73-62ee7a888606)
+
+<h2>Speech-to-Text (STT) - Whisper</h2>
+
+- Ideate, Prototype, Testing
+
+Speech-to-text allows us to conveniently use so-called "shotgun microphones", which can be pointed towards someone sitting in the audience, and their voice input is then recognized by the STT algorithm, which is converted to text and put in the ChatGPT input field. This makes it much easier to have engaging audience interaction, without an employee of the theatre having to type all audience input themselves. 
+
+
+During development, I encountered an issue where Whisper would only work the first time the "enable microphone" button was clicked. After a lot of debugging, I found that it was not able to overwrite the previous audio input file. Instead, it would simply ignore any command to create a new file and use the old file for Whisper instead. More information on this these custom nodes is given in [Custom Unreal Engine nodes](https://aitheatre.wixsite.com/aitheatre/post/our-own-chatgpt-implementation-nils-week-9-10-11-12#viewer-eqdmg).
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/0a217a5c-4f2b-4b9f-afc2-439631244b8b)
+
+<h2>ChatGPT output streaming</h2>
+
+- Testing, Prototype, Empathize, Define
+
+During our time in Oslo, the theatre provided us with a professional actress. That enabled us to test the Metahumans. While executing those tests, we noticed the eyes of the Metahuman also following the movement of the actress's eyes. It was too noticable to disregard, so I researched ways to keep the eye movement to a minimal. To achieve that, the text should stay in the same place. However, at that moment, all of the ChatGPT was shown at once on the screen, rather than "word for word". 
+
+What we wanted was already implemented by the web-version of ChatGPT. On there, the words are shown with a short delay between each. That gives the illusion that the AI is currently typing out the text. With the OpenAI API and its documentation, I was able to implement this in the proof of concept. It still needed some modification on my end because  that data also needed to be sent to Unreal Engine which caused some difficulties. 
+
+
+I decided to try to combine this with the TTS algorithm, to give the AI even more personality. Doing this in a realistic way is challenging. At the moment, there is a 0.32 second delay between each word output. No matter the length of the word, whether that is "hello" or "floccinaucinihilipilification", the delay is always 0.32 seconds. To do this realistically so that the word streaming is synchronized with the Text-to-speech algorithm, that delay would need to be dynamic. Currently, the level of quality of word streaming and TTS is sufficient and in my opinion it is not necessary to spend much more time on the topic.
+
+
+Below, you can see a demonstration of the word streaming, as well as Text-to-speech.
+
+https://github.com/ngmeijer/AITheatre/assets/58357808/8860886d-0f4a-474d-91b3-3023953385bf
+
+<h2>>Custom Unreal Engine nodes</h2>
+
+- Prototype
+
+To fix the earlier mentioned bug, I made a custom blueprint node. It is something I had never done before, so it's a useful skill to learn to become more proficient in Unreal Engine. Implementing custom functionality in blueprints allows for much more extensive possibilities, since the functionality we want might not always be available as a plugin or as base functionality. 
+
+
+<h2>Prototype audience interactivity app</h2>
+
+To test being able to have the audience interact with the theatre play, I created a relatively simple app, which enabled the user to click a button to "raise" or "lower" their hand. Eventually, this was supposed to transform into a wearable which would send that hand-state data to the Raspberry PI server, but we never ended up continuing with that concept because the project took a different direction.
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/c723751e-7623-4609-aefe-b3eab70ecc2d)
+
+In the image above, you can see the data that is received by the TCP server. Every time a person in the audience raises or lowers their hands, a status is being logged with the amount of hands raised. 
+
+![image](https://github.com/ngmeijer/AITheatre/assets/58357808/4d9017e8-5768-45e1-999a-8c195c3a4a74)
+
+In this image, a testing UI is visible with buttons for changing the hand state, input fields for the server IP address and port as well as a log text to check whether or not the device connected successfully to the server.
+
+
+Unfortunately, this concept never made it to actual development of the feature.
+
