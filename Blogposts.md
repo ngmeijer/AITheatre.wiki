@@ -670,34 +670,30 @@ __During the last few weeks, I spent most of my time working on my portfolio web
 
 <h3>Describe your learning activities within the project.</h3>
 
-*          Describe the learning activities you carried out within the various steps of the design model the teams used to develop the results of the various projects.
+*  Describe the learning activities you carried out within the various steps of the design model the teams used to develop the results of the various projects.
 
 Design model: Design thinking
 
 The first few weeks of the project was mostly brainstorming ideas collectively with the team. Occasionally with the clients as well, when we had one of our weekly meetings. During those meetings, they would provide feedback and we’d iterate on that, after which we’d present our findings during the following meeting. That’s how we went through the initial design thinking phases such as empathize, define, ideate and sometimes prototype. Most of the time, we also cycled through the phases individually. Especially as engineer & developer of the ChatGPT prototype, I needed to get feedback regularly and implement those ideas when & if I could. This required me to work separately a bit from the rest of my team, since they were often working on other activities unrelated to the ChatGPT prototype.
 
- 
-
 By the time we went on the Oslo trip, we also added the Test phase to this list. In Oslo, we were able to test physically and with multiple professionals from the theatre and AI development field.
 
- 
-
-*          What knowledge in the field of immersive technologies and storytelling did you gather and how did you apply it?
+*  What knowledge in the field of immersive technologies and storytelling did you gather and how did you apply it?
 
 I learned how to work with technology such as motion capture (both body and face), several programming languages (PHP for my website, Python for ChatGPT, Unreal Engine Blueprints & C++ for the prototype)
 
  
-*          What research methods did you use to gather this knowledge?
+*  What research methods did you use to gather this knowledge?
 
 Desk research, field research/testing on-site & online with clients.
 
  
-*         How will your learning activities help you to find the graduation job you are looking for?
+*  How will your learning activities help you to find the graduation job you are looking for?
 
 Since I worked with Unreal Engine during this project, I am now much more comfortable with the engine. Previously, I had only worked 1 Personal Portfolio course with the engine. Now I can also include graduation internships that work with Unreal Engine in my search.
 
  
-*         To what extent did your learning activities contribute to your desired profile as a CMGT professional?
+*  To what extent did your learning activities contribute to your desired profile as a CMGT professional?
 
 Since I learnt about several new technologies (MetaHuman, motion capture (body & face)), this gave me a portfolio piece I am happy with and increases my portfolio diversity. This helps appeal to a wide set of employers and should make it easier to find a job that is tailored to my CMGT profile.
 
