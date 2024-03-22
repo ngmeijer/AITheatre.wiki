@@ -1,3 +1,5 @@
+This wikipage is a very long one, please use the sidebar on the right to navigate through the content!
+
 <h1>Brainstorming & technical research | Nils - week 1/4</h1>
 
 <h2>My concepts</h2>
