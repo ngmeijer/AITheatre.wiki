@@ -1,7 +1,7 @@
 To get started on our wearable prototype, we borrowed a Raspberry Pi 2 from one of our CMGT teachers. This mini-computer will be used as a server, to which the data from all wearable devices is sent. The built Unreal Engine application will then communicate with the server to determine the proper actions to take in the application.
 
 
-<h3>The networking side
+<h3>The networking side</h3>
 
 * Prototype
 
