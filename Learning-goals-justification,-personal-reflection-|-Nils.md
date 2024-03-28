@@ -1,4 +1,3 @@
-<h1>Learning goals justification, personal reflection | Nils</h1>
 Since the project took quite a different direction compared to what I initially had in mind when writing down these learning goals, they don't quite align the tasks I worked on anymore. However, I would say I still learned a lot of useful skills and knowledge, which are still very much relevant to my role of programmer.
 
 At first, we were planning to work in Unity since that was an engine I was already highly familiar with. Making use of Unity is also what all my learning goals mention. However, since we decided the MetaHuman technology (only available in Unreal Engine) would be a core part of our project, we found that it would be a better idea to work fully in Unreal Engine. When we eventually wanted to connect several independent parts of our concept, it would be easier (or even make it possible in general) to do that since it was all in the same engine. 
