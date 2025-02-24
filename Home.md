@@ -3,6 +3,7 @@
 During this 5-month project, we worked with international clients. We even went to Oslo, Norway for 2 working days! This helped immensely with communicating to & with the clients what we and they envisioned for the product. Being on location enabled us to work with professional actors and technicians of the theatre.
 
 Jump to the [folder of blueprint node extensions in C++](https://github.com/ngmeijer/AITheatre/tree/ChatGPT/ChatGPT_Proto3/Source/ChatGPT_Proto3/Private)
+<br>
 Jump to the [python and blueprint snippets](https://github.com/ngmeijer/AITheatre/wiki#chatgptdalle-blueprint)
 
 <br><br>
